@@ -15,4 +15,6 @@ variable "isterraform" {
     default = "true"
 }
 
-
+variable  "s3_bucket" {
+  type = string
+}
