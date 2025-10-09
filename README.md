@@ -3,7 +3,7 @@ This project implements a Retrieval-Augmented Generation system deployed on AWS,
 
 ## Architecture
 
-![Architecture](\img\llm_rag_deploy_architecture.svg)
+![Architecture](/img/llm_rag_deploy_architecture.svg)
 ## Infrastructure
 
 The project infrastructure is deployed using Infrastructure as Code (IaC) with Terraform, following AWS best practices for security, scalability, and maintainability. The infrastructure consists of multiple modular components that work together to provide a complete RAG (Retrieval-Augmented Generation) system.
@@ -298,10 +298,9 @@ After running the deploy and the audit command, we have the following result:
 
 
 ## Deployed Resources
-![inference](\img\lambda_inference.png)
-![Lambdas](\img\deployed lambdas.png)
-![VPCS](\img\vpcs.png)
-![SUBNETS](\img\subnets.png)
-![ECS](\img\ecs.png)
-![TAGS](\img\tags.png)
-![efs](\img\efs.png)
+![inference](/img/lambda_inference.png)
+![VPCS](/img/vpcs.png)
+![SUBNETS](/img/subnets.png)
+![ECS](/img/ecs.png)
+![TAGS](/img/tags.png)
+![efs](/img/efs.png)
